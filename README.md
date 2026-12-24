@@ -29,4 +29,5 @@
 1. GitHub 仓库：`stockholm754-source/crazy-farmer-privacy`（Public）
 2. Pages：`main` 分支根目录，legacy 构建
 3. 入口：`index.html`；`.nojekyll` 关闭 Jekyll 处理
-4. 验证截图：`qa/`（本地渲染与线上渲染）
+4. 线上验证（2026-12-24）：HTTP 200；桌面 1440×1000、手机 390×844 均无横向溢出、无控制台报错，页面不加载外部字体 / 脚本 / 图片。
+5. 本地 `qa/` 保存验证脚本、报告与截图。
