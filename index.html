@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#2e4228">
+<title>隐私政策 · 疯狂农民 Crazy Farmer</title>
+<meta name="description" content="《疯狂农民》（Crazy Farmer）隐私政策：一款离线单机农场经营游戏，不收集个人信息，不接入第三方 SDK。">
+<style>
+:root{
+  --paper:#f2ead6;
+  --paper-light:#fbf7eb;
+  --paper-deep:#e7dcc3;
+  --ink:#2f3928;
+  --ink-soft:#545b48;
+  --muted:#656b54;
+  --green:#465e3b;
+  --green-deep:#2e4228;
+  --green-light:#e8edde;
+  --olive:#7c8c66;
+  --gold:#826127;
+  --gold-soft:#c6a66a;
+  --line:#d9ceb5;
+  --line-strong:#c5b898;
+  --serif:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong","SimSun",Georgia,serif;
+  --sans:"Noto Sans SC","PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  --latin:Georgia,"Times New Roman",serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  color:var(--ink);
+  font-family:var(--sans);
+  font-size:16px;
+  line-height:1.75;
+  background-color:var(--paper);
+  background-image:
+    radial-gradient(900px 480px at 92% -8%,rgba(183,144,77,.16),transparent 65%),
+    radial-gradient(760px 520px at -10% 26%,rgba(124,140,102,.12),transparent 68%),
+    repeating-linear-gradient(90deg,rgba(70,94,59,.035) 0,rgba(70,94,59,.035) 1px,transparent 1px,transparent 84px);
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+::selection{background:#cfd9b6;color:var(--green-deep)}
+a{color:inherit}
+.wrap{width:min(1120px,calc(100% - 48px));margin-inline:auto}
+.skip-link{
+  position:absolute;left:16px;top:-80px;z-index:20;
+  padding:10px 18px;border-radius:8px;
+  background:var(--green-deep);color:#fff8e6;text-decoration:none;font-size:14px;
+}
+.skip-link:focus{top:16px}
+
+/* ── Top bar ─────────────────────────────── */
+.topbar{padding:26px 0}
+.topbar-inner{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--green-deep)}
+.brand svg{width:36px;height:36px;flex:none}
+.brand-name{font-family:var(--serif);font-weight:700;font-size:20px;letter-spacing:.22em;white-space:nowrap}
+.brand-latin{font-family:var(--latin);font-size:10px;letter-spacing:.24em;color:var(--muted);padding-left:14px;border-left:1px solid var(--line-strong);white-space:nowrap}
+.doc-pill{
+  flex:none;font-size:12px;letter-spacing:.22em;color:var(--green-deep);
+  border:1px solid var(--line-strong);border-radius:999px;padding:8px 20px 8px 23px;
+  background:rgba(251,247,235,.45);white-space:nowrap;
+}
+
+/* ── Hero ────────────────────────────────── */
+.hero{
+  display:grid;grid-template-columns:minmax(0,1.42fr) minmax(200px,.58fr);
+  align-items:center;gap:44px;
+  padding:clamp(46px,7vw,92px) 0 46px;
+}
+.eyebrow{
+  display:flex;align-items:center;gap:14px;margin:0 0 26px;
+  font-family:var(--latin);font-size:11px;letter-spacing:.3em;color:var(--gold);
+}
+.eyebrow::before{content:"";width:36px;height:1px;background:var(--gold);flex:none}
+.eyebrow .cn{font-family:var(--sans);letter-spacing:.26em}
+.hero h1{
+  margin:0;font-family:var(--serif);font-weight:600;
+  font-size:clamp(56px,8.4vw,108px);line-height:1.08;letter-spacing:.07em;
+  color:var(--green-deep);
+}
+.hero-en{
+  margin:14px 0 28px;font-family:var(--latin);font-weight:400;
+  font-size:clamp(15px,2vw,23px);letter-spacing:.3em;color:var(--gold);
+}
+.hero-game{
+  margin:0 0 18px;font-family:var(--serif);font-size:clamp(19px,2.3vw,25px);
+  letter-spacing:.08em;color:var(--green-deep);
+}
+.hero-game span{font-family:var(--latin);font-size:.72em;letter-spacing:.14em;color:var(--muted);margin-left:.6em}
+.hero-lead{
+  margin:0;max-width:35em;font-size:16.5px;line-height:2;color:var(--ink-soft);
+}
+.hero-art{display:flex;justify-content:flex-end}
+.seal{
+  position:relative;width:min(100%,258px);aspect-ratio:1;border-radius:50%;
+  display:grid;place-items:center;transform:rotate(4deg);
+  background:radial-gradient(circle at 32% 24%,#fffdf5 0,rgba(255,253,245,.4) 32%,#ede2c8 100%);
+  border:1px solid var(--line-strong);
+  box-shadow:0 32px 62px rgba(46,66,40,.14),inset 0 0 0 9px rgba(251,247,235,.65),inset 0 0 0 10px var(--line);
+}
+.seal::before{content:"";position:absolute;inset:22px;border:1px dashed var(--line-strong);border-radius:50%}
+.seal-content{position:relative;text-align:center;padding:20px}
+.seal svg{width:46px;height:46px;color:var(--green);display:block;margin:0 auto 8px}
+.seal strong{
+  display:block;font-family:var(--serif);font-weight:600;font-size:40px;line-height:1.25;
+  letter-spacing:.12em;padding-left:.12em;color:var(--green-deep);
+}
+.seal span{display:block;margin-top:5px;font-size:12px;letter-spacing:.16em;color:var(--muted)}
+.seal em{
+  display:inline-block;margin-top:13px;padding-top:10px;border-top:1px solid var(--line-strong);
+  font-family:var(--latin);font-style:normal;font-size:8.5px;letter-spacing:.23em;color:var(--gold);
+}
+
+/* ── Key facts band ──────────────────────── */
+.facts{
+  list-style:none;margin:0;padding:31px 36px;
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+  background:var(--green-deep);color:var(--paper-light);
+  border-radius:20px;overflow:hidden;
+  box-shadow:0 20px 42px rgba(38,55,31,.18);
+}
+.facts li{padding:2px 25px;border-left:1px solid rgba(248,239,219,.17);min-width:0}
+.facts li:first-child{border-left:0;padding-left:0}
+.facts li:last-child{padding-right:0}
+.facts strong{
+  display:block;font-family:var(--serif);font-weight:600;font-size:20px;
+  letter-spacing:.08em;line-height:1.55;color:#fbf4df;
+}
+.facts span{display:block;margin-top:4px;font-size:12px;line-height:1.75;letter-spacing:.02em;color:rgba(247,240,219,.65)}
+
+/* ── Content layout ──────────────────────── */
+.content{
+  display:grid;grid-template-columns:192px minmax(0,1fr);
+  gap:52px;align-items:start;padding:54px 0 92px;
+}
+.toc{position:sticky;top:28px}
+.toc-title{margin:0 0 15px;font-family:var(--latin);font-size:10.5px;letter-spacing:.24em;color:var(--gold)}
+.toc ol{list-style:none;margin:0;padding:0}
+.toc a{
+  display:flex;align-items:baseline;gap:10px;padding:6px 0;
+  color:var(--ink-soft);text-decoration:none;font-size:13px;line-height:1.6;
+  transition:color .18s ease;
+}
+.toc a:hover,.toc a:focus-visible{color:var(--green-deep);text-decoration:underline;text-underline-offset:4px}
+.toc .no{flex:none;min-width:19px;font-family:var(--latin);font-size:10px;letter-spacing:.05em;color:var(--gold)}
+.toc-foot{margin-top:20px;padding-top:16px;border-top:1px solid var(--line);font-size:11px;line-height:1.85;color:var(--muted)}
+.print-btn{
+  display:inline-flex;align-items:center;gap:7px;margin-top:13px;padding:7px 12px;
+  font:inherit;font-size:11.5px;color:var(--green-deep);cursor:pointer;
+  background:rgba(251,247,235,.5);border:1px solid var(--line-strong);border-radius:7px;
+  transition:background .18s ease;
+}
+.print-btn:hover{background:var(--paper-light)}
+.print-btn svg{width:14px;height:14px;flex:none}
+
+/* ── Policy card ─────────────────────────── */
+.policy-card{
+  position:relative;overflow:hidden;
+  padding:clamp(30px,5vw,62px);
+  background:var(--paper-light);
+  border:1px solid rgba(197,184,152,.6);border-radius:24px;
+  box-shadow:0 26px 70px rgba(58,71,39,.09);
+}
+.policy-card::before{
+  content:"";position:absolute;inset:0 0 auto;height:5px;
+  background:linear-gradient(90deg,var(--green) 0,#788b61 55%,var(--gold-soft) 100%);
+}
+.doc-meta{
+  display:flex;flex-wrap:wrap;gap:7px 28px;
+  margin:0 0 32px;padding:0 0 20px;border-bottom:1px solid var(--line);
+  font-size:12.5px;line-height:1.75;color:var(--ink-soft);
+}
+.doc-meta span{
+  margin-right:8px;font-family:var(--latin);font-size:10px;
+  letter-spacing:.12em;color:var(--gold);
+}
+.clause{scroll-margin-top:26px}
+.clause + .clause{margin-top:42px;padding-top:42px;border-top:1px solid var(--line)}
+.clause-head{display:flex;align-items:baseline;gap:16px;margin-bottom:17px}
+.clause-num{flex:none;padding-top:9px;font-family:var(--latin);font-size:12px;letter-spacing:.12em;color:var(--gold)}
+.clause h2{
+  margin:0;font-family:var(--serif);font-weight:600;
+  font-size:clamp(23px,2.6vw,30px);line-height:1.55;letter-spacing:.04em;color:var(--green-deep);
+}
+.clause p{margin:0 0 14px;font-size:15.5px;line-height:1.98;color:var(--ink-soft)}
+.clause p:last-child{margin-bottom:0}
+.clause strong{font-weight:600;color:var(--ink)}
+.clause ul{list-style:none;margin:5px 0 17px;padding:0}
+.clause li{
+  position:relative;margin:7px 0;padding-left:24px;
+  font-size:15.5px;line-height:1.92;color:var(--ink-soft);
+}
+.clause li::before{content:"";position:absolute;left:5px;top:.86em;width:6px;height:6px;border-radius:50%;background:var(--olive)}
+.statement{
+  margin:8px 0 24px !important;padding-left:21px;border-left:4px solid var(--gold-soft);
+  font-family:var(--serif);font-size:clamp(24px,3.2vw,34px) !important;line-height:1.55 !important;
+  letter-spacing:.04em;color:var(--green-deep) !important;
+}
+.note{
+  margin-top:4px !important;padding:14px 18px;border-radius:10px;
+  background:rgba(124,140,102,.1);border:1px solid rgba(124,140,102,.22);
+  font-size:13.5px !important;line-height:1.9 !important;color:var(--ink-soft) !important;
+}
+.contact-box{
+  margin:18px 0 4px;padding:25px 28px;border-radius:14px;
+  background:linear-gradient(135deg,rgba(70,94,59,.1),rgba(157,121,61,.08));
+  border:1px solid rgba(124,140,102,.3);
+}
+.contact-box dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 22px;margin:0}
+.contact-box dt{font-size:13px;color:var(--muted);letter-spacing:.06em}
+.contact-box dd{margin:0;font-size:15.5px;font-weight:600;color:var(--green-deep);word-break:break-word}
+.contact-box a{color:var(--green-deep);text-decoration:underline;text-decoration-color:var(--gold-soft);text-underline-offset:4px}
+.contact-box a:hover{color:var(--gold)}
+.closing{
+  margin-top:28px;padding-top:22px;border-top:1px dashed var(--line-strong);
+  font-family:var(--serif);font-size:16px;letter-spacing:.06em;color:var(--green);
+}
+
+/* ── Footer ──────────────────────────────── */
+.site-footer{border-top:1px solid var(--line-strong);padding:27px 0 42px;font-size:12px;color:var(--muted)}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+.footer-inner p{margin:0}
+.footer-links{display:flex;gap:24px;flex-wrap:wrap}
+.footer-links a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line-strong);padding-bottom:1px}
+.footer-links a:hover{color:var(--green-deep);border-color:var(--green)}
+
+/* ── Responsive ──────────────────────────── */
+@media (max-width:960px){
+  .hero{grid-template-columns:1fr;gap:30px}
+  .hero-art{justify-content:flex-start}
+  .seal{width:176px;transform:rotate(-3deg)}
+  .seal::before{inset:15px}
+  .seal-content{padding:12px}
+  .seal svg{width:30px;height:30px;margin-bottom:4px}
+  .seal strong{font-size:27px}
+  .seal span{font-size:10px;letter-spacing:.1em}
+  .seal em{display:none}
+  .content{grid-template-columns:1fr;gap:28px;padding-top:36px}
+  .toc{position:static}
+  .toc ol{
+    display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:22px;
+    padding:19px 24px;border:1px solid rgba(197,184,152,.6);border-radius:15px;
+    background:rgba(251,247,235,.6);
+  }
+  .toc-title{margin-bottom:10px}
+  .toc-foot{display:none}
+}
+@media (max-width:700px){
+  .wrap{width:calc(100% - 34px)}
+  .topbar{padding:19px 0}
+  .brand{gap:9px}
+  .brand svg{width:30px;height:30px}
+  .brand-name{font-size:17px;letter-spacing:.18em}
+  .brand-latin{display:none}
+  .doc-pill{font-size:11px;letter-spacing:.14em;padding:6px 14px}
+  .hero{padding:34px 0 32px;gap:24px}
+  .eyebrow{font-size:10px;margin-bottom:19px}
+  .hero-en{margin:10px 0 22px}
+  .hero-lead{font-size:15.5px;line-height:1.95}
+  .hero-art{display:none}
+  .facts{grid-template-columns:repeat(2,minmax(0,1fr));padding:25px 23px;gap:21px 0;border-radius:16px}
+  .facts li{padding:0 16px;border-left:1px solid rgba(248,239,219,.17)}
+  .facts li:nth-child(odd){padding-left:0;border-left:0}
+  .facts li:nth-child(even){padding-right:0}
+  .facts strong{font-size:17px;letter-spacing:.06em}
+  .facts span{font-size:11px;margin-top:2px}
+  .content{padding:28px 0 58px;gap:24px}
+  .toc ol{grid-template-columns:repeat(2,minmax(0,1fr));padding:16px 18px;column-gap:14px}
+  .toc a{font-size:12.5px;padding:5px 0;gap:7px}
+  .policy-card{padding:27px 21px 30px;border-radius:16px}
+  .policy-card::before{height:4px}
+  .doc-meta{gap:4px 20px;margin-bottom:26px;padding-bottom:16px;font-size:12px}
+  .doc-meta span{margin-right:5px;font-size:9.5px}
+  .clause + .clause{margin-top:32px;padding-top:32px}
+  .clause-head{gap:10px;margin-bottom:13px}
+  .clause-num{padding-top:7px;font-size:11px}
+  .clause p,.clause li{font-size:15px;line-height:1.9}
+  .clause li{padding-left:20px}
+  .statement{padding-left:15px;font-size:25px !important}
+  .note{padding:12px 14px;font-size:12.5px !important}
+  .contact-box{padding:19px 17px}
+  .contact-box dl{grid-template-columns:1fr;gap:1px}
+  .contact-box dd{margin-bottom:9px}
+  .contact-box dd:last-child{margin-bottom:0}
+  .site-footer{padding:23px 0 30px}
+  .footer-inner{display:block}
+  .footer-links{margin-top:11px;gap:18px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none !important}
+}
+@media print{
+  @page{margin:18mm 16mm}
+  body{background:#fff;color:#111;font-size:11pt}
+  .wrap{width:auto;margin:0}
+  .skip-link,.topbar,.hero-art,.toc,.site-footer,.print-btn{display:none !important}
+  .hero{display:block;padding:0 0 16px;border-bottom:1px solid #999}
+  .hero h1{font-size:30pt;color:#111}
+  .hero-en,.hero-game,.hero-lead{color:#333}
+  .hero-lead{font-size:11pt}
+  .facts{display:block;background:#fff;color:#111;box-shadow:none;border:1px solid #999;padding:10px 14px;border-radius:0}
+  .facts li{display:inline;padding:0 14px;border:0}
+  .facts strong{display:inline;color:#111;font-size:11pt}
+  .facts span{display:inline;color:#333;font-size:9pt}
+  .content{display:block;padding:16px 0 0}
+  .policy-card{border:0;box-shadow:none;padding:0;border-radius:0;background:#fff;overflow:visible}
+  .policy-card::before{display:none}
+  .clause + .clause{margin-top:22px;padding-top:22px}
+  .clause{break-inside:avoid-page}
+  .clause p,.clause li{font-size:10.5pt;line-height:1.75;color:#222}
+  .clause h2{font-size:15pt;color:#111}
+  .statement{font-size:17pt !important;color:#111 !important}
+  .contact-box{background:#f4f4f4;border:1px solid #bbb}
+  .contact-box a{color:#111}
+  a{text-decoration:none}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="https://stockholm754-source.github.io/crazy-farmer-play/" aria-label="疯狂农民游戏主页">
+      <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M32 57V29"/>
+        <path d="M32 41c-10 0-17-6-18-15 10 0 17 6 18 15Z"/>
+        <path d="M32 34c9-1 16-7 17-16-10 1-16 7-17 16Z"/>
+        <path d="M32 23c0-7 5-12 13-13 0 8-5 12-13 13Z"/>
+        <path d="M22 57h20"/>
+      </svg>
+      <span class="brand-name">疯狂农民</span>
+      <span class="brand-latin">CRAZY FARMER</span>
+    </a>
+    <span class="doc-pill">隐私政策</span>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <section class="hero" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">CRAZY FARMER <span class="cn">·</span> 法律文件</p>
+        <h1 id="page-title">隐私政策</h1>
+        <p class="hero-en">PRIVACY POLICY</p>
+        <p class="hero-game">《疯狂农民》<span>Crazy Farmer</span></p>
+        <p class="hero-lead">我们只种田，不收集你的个人信息。本游戏是一款离线单机农场经营游戏：无需注册账号，不收集、不上传、不共享任何个人信息，也没有接入第三方 SDK。</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="seal">
+          <div class="seal-content">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M32 57V29"/>
+              <path d="M32 41c-10 0-17-6-18-15 10 0 17 6 18 15Z"/>
+              <path d="M32 34c9-1 16-7 17-16-10 1-16 7-17 16Z"/>
+              <path d="M32 23c0-7 5-12 13-13 0 8-5 12-13 13Z"/>
+              <path d="M22 57h20"/>
+            </svg>
+            <strong>不收集</strong>
+            <span>你的个人信息</span>
+            <em>NO PERSONAL DATA</em>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <ul class="facts" aria-label="隐私政策要点">
+      <li><strong>无需账号</strong><span>不注册，不登录</span></li>
+      <li><strong>零信息收集</strong><span>不读取设备与个人资料</span></li>
+      <li><strong>存档不上传</strong><span>进度只保存在你的设备</span></li>
+      <li><strong>无第三方 SDK</strong><span>没有广告、统计或推送</span></li>
+    </ul>
+
+    <div class="content">
+      <nav class="toc" aria-label="本页目录">
+        <p class="toc-title">CONTENTS / 目录</p>
+        <ol>
+          <li><a href="#scope"><span class="no">01</span>适用范围</a></li>
+          <li><a href="#collection"><span class="no">02</span>我们收集哪些个人信息</a></li>
+          <li><a href="#local"><span class="no">03</span>仅保存在你设备上的数据</a></li>
+          <li><a href="#sharing"><span class="no">04</span>共享、转让与公开披露</a></li>
+          <li><a href="#security"><span class="no">05</span>信息安全</a></li>
+          <li><a href="#rights"><span class="no">06</span>你的权利</a></li>
+          <li><a href="#minors"><span class="no">07</span>未成年人保护</a></li>
+          <li><a href="#updates"><span class="no">08</span>本政策的更新</a></li>
+          <li><a href="#contact"><span class="no">09</span>联系我们</a></li>
+        </ol>
+        <div class="toc-foot">
+          版本：v1.0
+          <br>
+          <button class="print-btn" type="button" onclick="window.print()">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v7H6z"/></svg>
+            打印 / 存为 PDF
+          </button>
+        </div>
+      </nav>
+
+      <article class="policy-card" aria-label="疯狂农民隐私政策全文">
+        <div class="doc-meta" aria-label="政策文件信息">
+          <div><span>UPDATED</span>更新日期：2026 年 12 月 24 日</div>
+          <div><span>EFFECTIVE</span>生效日期：2026 年 12 月 24 日</div>
+          <div><span>VERSION</span>版本：v1.0</div>
+        </div>
+        <section class="clause" id="scope">
+          <div class="clause-head"><span class="clause-num">01</span><h2>适用范围</h2></div>
+          <p>本隐私政策适用于由 <strong>stockholm</strong>（以下称“我们”）开发并运营的游戏《疯狂农民》（Crazy Farmer，以下称“本游戏”），覆盖本游戏的 Android 版、Windows 桌面版及网页版。</p>
+          <p>本政策说明我们在你使用本游戏时如何对待你的信息。当你通过应用商店、游戏分发平台或网页托管服务访问、下载本游戏或本页面时，相关平台对信息的处理适用其各自的隐私政策。</p>
+        </section>
+
+        <section class="clause" id="collection">
+          <div class="clause-head"><span class="clause-num">02</span><h2>我们收集哪些个人信息</h2></div>
+          <p class="statement">本游戏不收集任何个人信息。</p>
+          <p>本游戏是一款离线单机农场经营游戏，不提供账号注册、登录、社交、充值、广告或云存档服务，也没有由我们运营的后端服务器。我们不会收集、存储、使用、传输或向第三方提供你的姓名、手机号、身份证号码、电子邮箱、通讯录、位置信息、设备标识符、IP 地址、浏览记录等任何个人信息。</p>
+          <p>本游戏不会申请或调用定位、相机、麦克风、相册、通讯录、短信、通话记录、日历、蓝牙、剪贴板等系统权限或敏感设备功能。Android 版本不声明任何系统权限；Windows 桌面版本也不接受任何系统权限请求。</p>
+          <p>本游戏未接入任何第三方 SDK，包括但不限于广告、统计分析、崩溃上报、推送、登录、支付、分享等 SDK，也未使用 Cookie、像素标签、设备指纹等追踪技术。游戏中使用的 Three.js、字体、音乐等资源随安装包在本地提供，不承担信息收集功能。</p>
+          <p>如未来版本增加需要处理个人信息的任何功能，我们会依法另行告知并取得你的同意，同时更新本政策。</p>
+        </section>
+
+        <section class="clause" id="local">
+          <div class="clause-head"><span class="clause-num">03</span><h2>仅保存在你设备上的数据</h2></div>
+          <p>为了让你能继续自己的农场，本游戏会在你的设备本地保存以下数据，用于实现基本游戏功能：</p>
+          <ul>
+            <li><strong>游戏存档及备份：</strong>农场进度、手动存档、自动备份等；</li>
+            <li><strong>偏好设置：</strong>声音与画面、音量、画质、大字阅读、界面与镜头动效等设置；</li>
+            <li><strong>其他本地记录：</strong>新手教学进度、自动经营设置、值班记录等。</li>
+          </ul>
+          <p>上述数据仅保存在你的设备本地（例如浏览器或应用 WebView 的本地存储），仅用于在你的设备上恢复游戏进度和偏好设置。这些数据不会被上传至我们或第三方的服务器，我们也无法远程访问、获取或删除它们。</p>
+          <p>你可以在游戏内使用“导出存档”将存档保存到你自行选择的位置，或使用“导入存档”读取本地存档文件。导出与导入均在你的设备上完成，我们不会接收相关文件。</p>
+          <p>本地数据将一直保留在你的设备上，直至你将其删除。你可以通过清除应用数据、卸载本游戏或清除浏览器网站数据来删除这些数据。在卸载、清除数据或更换设备前，建议先导出存档备份。</p>
+          <p class="note">你的设备系统或浏览器可能提供云备份、同步等功能；是否开启由你的设备设置及相应服务提供方决定，相关处理适用其自身规则，我们不会接收其中的任何数据。</p>
+        </section>
+
+        <section class="clause" id="sharing">
+          <div class="clause-head"><span class="clause-num">04</span><h2>共享、转让与公开披露</h2></div>
+          <p>我们不会收集你的个人信息，因此不会向任何公司、组织或个人共享、转让或公开披露你的个人信息，也不会出售你的个人信息，不会将其用于广告定向推送、自动化决策或向境外提供。</p>
+          <p>本游戏不包含任何来自第三方的广告、统计、推送、登录、支付或其他嵌入式 SDK。</p>
+          <p>当你通过应用商店、游戏分发平台（如 TapTap）或网页托管服务（如 GitHub Pages）访问、下载本游戏或访问本页面时，相关平台可能会依据其自身规则记录必要的访问日志、设备或账号信息。该等信息的处理由平台负责，适用其隐私政策，不属于本游戏收集信息的范围。</p>
+        </section>
+
+        <section class="clause" id="security">
+          <div class="clause-head"><span class="clause-num">05</span><h2>信息安全</h2></div>
+          <p>由于我们不收集、不存储你的个人信息，因此不存在因我们的服务器存储你的信息而发生泄露、篡改或丢失的风险。</p>
+          <p>本地存档保存在你的设备中，受你的设备及浏览器自身的安全机制保护。请妥善保管你的设备与账号；在分享截图或存档文件前，请确认其中不含你本人或他人的个人信息。我们不会通过本游戏向你索取密码、验证码、银行卡号等敏感信息。</p>
+          <p>如你发现本游戏存在意外收集或对外传输数据的情况，请立即通过本政策第 09 节的方式联系我们核实处理。</p>
+        </section>
+
+        <section class="clause" id="rights">
+          <div class="clause-head"><span class="clause-num">06</span><h2>你的权利</h2></div>
+          <p>按照《中华人民共和国个人信息保护法》等相关法律法规，你有权对你的个人信息行使查阅、复制、更正、补充、删除、撤回同意等权利。由于本游戏不收集你的个人信息，也不提供账号注册，因此我们无法且不会持有你的个人信息，不存在需要由我们删除的远程数据或账号注销事项。</p>
+          <p>你可以自行管理、导出或删除保存在设备本地的存档和设置：使用游戏内“导出存档”保存备份；通过清除应用数据、卸载本游戏或清除浏览器网站数据删除本地数据。</p>
+          <p>如你对本游戏是否处理了你的个人信息有疑问，或希望行使上述权利、投诉或反馈，请通过第 09 节的方式联系我们。我们将在核实后 15 个工作日内答复。</p>
+        </section>
+
+        <section class="clause" id="minors">
+          <div class="clause-head"><span class="clause-num">07</span><h2>未成年人保护</h2></div>
+          <p>本游戏不含广告、社交、充值功能，不会收集任何未成年人（包括不满十四周岁的儿童）的个人信息。我们建议未成年人在监护人的陪同和指导下阅读本政策并使用本游戏。</p>
+          <p>如你作为监护人发现我们在未经同意的情况下意外处理了儿童的个人信息，请通过下方邮箱联系我们，我们将在核实后及时删除相关数据。</p>
+        </section>
+
+        <section class="clause" id="updates">
+          <div class="clause-head"><span class="clause-num">08</span><h2>本政策的更新</h2></div>
+          <p>我们可能会根据法律法规、监管要求或游戏功能的变化更新本政策。更新后的政策会在本页面公布，并同步更新页面顶部及目录中的“更新日期”和“生效日期”。</p>
+          <p>如未来更新涉及收集或使用个人信息等重大变化，我们会通过游戏内提示或页面显著位置公布，并在法律要求的情况下单独取得你的同意。你可以在本页面随时查看最新版本。</p>
+        </section>
+
+        <section class="clause" id="contact">
+          <div class="clause-head"><span class="clause-num">09</span><h2>联系我们</h2></div>
+          <p>如你对本政策或本游戏的信息处理有任何疑问、意见、投诉或建议，可以通过以下方式联系我们：</p>
+          <div class="contact-box">
+            <dl>
+              <dt>开发者 / 运营者</dt>
+              <dd>stockholm</dd>
+              <dt>联系邮箱</dt>
+              <dd><a href="mailto:2586659439@qq.com">2586659439@qq.com</a></dd>
+              <dt>适用范围</dt>
+              <dd>《疯狂农民》Crazy Farmer</dd>
+            </dl>
+          </div>
+          <p>我们将在收到并核实后 15 个工作日内答复。为保护你的安全，请勿在邮件中发送身份证号、密码、验证码等敏感信息。</p>
+          <p class="closing">我们重视你的隐私。希望你在苔湾种田愉快。</p>
+        </section>
+      </article>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>© 2026 stockholm · 《疯狂农民》Crazy Farmer · 隐私政策 v1.0</p>
+    <div class="footer-links">
+      <a href="https://stockholm754-source.github.io/crazy-farmer-play/">游戏主页</a>
+      <a href="mailto:2586659439@qq.com">联系我们</a>
+      <a href="#main">回到顶部 ↑</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
